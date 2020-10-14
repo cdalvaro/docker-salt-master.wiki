@@ -1,5 +1,3 @@
-# Configuration
-
 ## Table of Contents
 - [Custom States](#custom-states)
 - [Minion Keys](#minion-keys)
