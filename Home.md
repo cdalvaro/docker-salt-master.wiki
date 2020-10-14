@@ -11,7 +11,7 @@ For other methods to install SaltStack please refer to the [Official SaltStack I
 - [Installation](Installation)
   - [Changelog](CHANGELOG.md)
 - [Quick Start](#quick-start)
-- [Configuration](#configuration)
+- [Configuration](Configuration)
   - [Custom States](#custom-states)
   - [Minion Keys](#minion-keys)
   - [Master Signed Keys](#master-signed-keys)
