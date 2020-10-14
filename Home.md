@@ -8,7 +8,7 @@ For other methods to install SaltStack please refer to the [Official SaltStack I
 
 ## Table of Contents
 
-- [Installation](#installation)
+- [Installation](https://github.com/cdalvaro/docker-salt-master/wiki/Installation)
   - [Changelog](CHANGELOG.md)
 - [Quick Start](#quick-start)
 - [Configuration](#configuration)
