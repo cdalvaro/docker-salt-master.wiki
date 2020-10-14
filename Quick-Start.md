@@ -1,5 +1,3 @@
-# Quick Start
-
 The quickest way to get started is using [docker-compose](https://docs.docker.com/compose/).
 
 ```sh
