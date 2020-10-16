@@ -9,7 +9,7 @@ For other methods to install SaltStack please refer to the [Official SaltStack I
 ## Table of Contents
 
 - [Installation](Installation)
-- [Quick Start](Quick-Start)
+  - [Quick Start](Quick-Start)
 - [Configuration](Configuration)
 - [Usage](Usage)
 - [Shell Access](Shell-Access)
