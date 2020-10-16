@@ -83,7 +83,7 @@ rest_cherrypy:
 ```
 
 The container exposes port `8000` by default, although you can map this port to whatever port you like in
-your `docker run` command or in your `docker-compose.yml` file.
+your `docker run` command:
 
 ```sh
 docker run --name salt_stack --detach \
@@ -93,8 +93,11 @@ docker run --name salt_stack --detach \
     --volume $(pwd)/roots/:/home/salt/data/srv/ \
     --volume $(pwd)/keys/:/home/salt/data/keys/ \
     --volume $(pwd)/config/:/home/salt/data/config/ \
-    cdalvaro/docker-salt-master:3001.1
+    cdalvaro/docker-salt-master:latest
 ```
+
+If you choose using the [docker-compose.yml](docker-compose.yml) to manage your salt-master instance,
+uncomment salt-api settings to enable and configure the service.
 
 By default, user `salt_api` is created and you can set its password by setting the environment variable
 `SALT_API_USER_PASS`.
@@ -102,7 +105,7 @@ By default, user `salt_api` is created and you can set its password by setting t
 You can also change the salt-api _username_ by setting `SALT_API_USER`.
 It is possible to disable this user by explicitly setting this variable to an empty string: `SALT_API_USER=''` if you are going to use an `LDAP` server.
 
-As a security measure, if `SALT_API_USER_PASS` is set to `true` and you don't disable `SALT_API_USER`,
+As a security measure, if `SALT_API_SERVICE_ENABLED` is set to `true` and you don't disable `SALT_API_USER`,
 you'll be required to set `SALT_API_USER_PASS`. Otherwise initialization will fail and your Docker image won't work.
 
 With all that set, you'll be able to provide your _salt-api_ custom configuration by creating the `salt-api.conf`
@@ -207,7 +210,7 @@ _pygit2.GitError: Failed to authenticate SSH session: Unable to send userauth-pu
 
 look if your private key hash empty lines at the bottom of the file and suppress them for solving the error.
 
-### 3rd Party Formulas
+## 3rd Party Formulas
 
 You can add third party formulas to your configuration simply by adding them to your `gitfs_remotes`:
 
@@ -263,7 +266,7 @@ docker exec -it salt_stack /sbin/entrypoint.sh app:reload-3rd-formulas
 
 `file_roots` base configuration file will be updated with current existing formulas and `salt-master` service will be restarted to reload the new configuration.
 
-## Logs
+### Logs
 
 Salt logs are accessible by mounting the volume `/home/salt/data/logs/`.
 
