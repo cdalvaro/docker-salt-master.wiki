@@ -2,3 +2,4 @@
 - [Installation](Installation)
   - [Quick Start](Quick-Start)
 - [Configuration](Configuration)
+- [Usage](Usage)
