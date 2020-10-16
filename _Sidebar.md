@@ -1,3 +1,4 @@
 - [Home](Home)
 - [Installation](Installation)
   - [Quick Start](Quick-Start)
+- [Configuration](Configuration)
