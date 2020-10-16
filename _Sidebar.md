@@ -1,2 +1,2 @@
-- [Home](Dockerized-SaltStack-Master)
+- [Home](Home)
 - [Installation](Installation)
