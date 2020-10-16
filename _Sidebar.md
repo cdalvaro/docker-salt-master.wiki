@@ -3,3 +3,5 @@
   - [Quick Start](Quick-Start)
 - [Configuration](Configuration)
 - [Usage](Usage)
+- [Shell Access](Shell-Access)
+- [Restart Services](Restart-Services)
