@@ -1,2 +1,2 @@
-[Home](Home)
-[Installation](Installation)
+- [Home](Home)
+- [Installation](Installation)
