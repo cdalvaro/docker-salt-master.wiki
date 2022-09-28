@@ -4,13 +4,13 @@ The quickest way to get started is using [docker-compose](https://docs.docker.co
 wget https://raw.githubusercontent.com/cdalvaro/docker-salt-master/master/docker-compose.yml
 ```
 
-Start SaltStack master using:
+Start the `docker-salt-master` container with the `docker-compose.yml` file by executing:
 
 ```sh
 docker-compose up --detach
 ```
 
-Alternatively, you can manually launch the `docker-salt-master`  container:
+Alternatively, you can manually launch the `docker-salt-master` container:
 
 ```sh
 docker run --name salt_master --detach \
@@ -18,5 +18,5 @@ docker run --name salt_master --detach \
     --env 'SALT_LOG_LEVEL=info' \
     --volume $(pwd)/roots/:/home/salt/data/srv/ \
     --volume $(pwd)/keys/:/home/salt/data/keys/ \
-    cdalvaro/docker-salt-master:latest
+    ghcr.io/cdalvaro/docker-salt-master:latest
 ```
