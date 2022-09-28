@@ -1,10 +1,12 @@
-# Dockerized SaltStack Master
+# Dockerized Salt Master
 
-Dockerfile to build a [SaltStack](https://www.saltstack.com) Master image for the Docker opensource container platform.
+Dockerfile to build a [Salt Project](https://saltproject.io) Master image for the Docker opensource container platform.
 
-SaltStack Master is set up in the Docker image using the install from git source method as documented in the the [official bootstrap](https://docs.saltstack.com/en/latest/topics/tutorials/salt_bootstrap.html) documentation.
+`salt-master` is installed inside the Docker image using git source as documented in
+the [official bootstrap](https://docs.saltproject.io/en/latest/topics/tutorials/salt_bootstrap.html) documentation.
 
-For other methods to install SaltStack please refer to the [Official SaltStack Installation Guide](https://docs.saltstack.com/en/latest/topics/installation/index.html).
+For other methods to install `salt-master` please refer to
+the [Official Salt Project Installation Guide](https://docs.saltproject.io/en/latest/topics/installation/index.html).
 
 ## Table of Contents
 
